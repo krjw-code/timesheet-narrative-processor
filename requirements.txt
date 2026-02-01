@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+gunicorn
+azure-storage-blob
+aiohttp
+pandas
+openpyxl
+python-multipart
